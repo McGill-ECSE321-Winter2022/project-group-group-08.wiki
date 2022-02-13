@@ -1,7 +1,5 @@
 # 1. Requirements Model
-
-### Functional System Requirements
-
+## Functional System Requirements
 1. The grocery store software system shall allow users to manage their accounts\
 1.1 The grocery store software system shall allow the owner/employees/users to manage their own account’s settings\
 1.2 The grocery store software system shall allow the owner/employees to create/delete/ban a user’s account\
@@ -23,7 +21,6 @@
 5.3 The grocery store software system shall apply a delivery fee to the customers living outside the town borders\
 5.4 The grocery store software system shall keep track of the items which have been sold
 
-
 ## Non-functional System Requirement
 
 6. The grocery store software system’s database structures shall be optimized in such a way that there are no repeated information saved
@@ -34,3 +31,5 @@
 
 ## Use Case Diagrams
 
+# 2. Domain Model
+The UML class diagram should be included here.
