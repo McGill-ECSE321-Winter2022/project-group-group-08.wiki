@@ -1,4 +1,6 @@
-# Functional System Requirements
+# 1. Requirements Model
+
+### Functional System Requirements
 
 1. The grocery store software system shall allow users to manage their accounts\
 1.1 The grocery store software system shall allow the owner/employees/users to manage their own account’s settings\
@@ -22,7 +24,7 @@
 5.4 The grocery store software system shall keep track of the items which have been sold
 
 
-# Non-functional System Requirement
+## Non-functional System Requirement
 
 6. The grocery store software system’s database structures shall be optimized in such a way that there are no repeated information saved
 
@@ -30,5 +32,5 @@
 
 8. The grocery store software system shall allow users to add in any amount of quantity desired given that it is available in store
 
-# Use Case Diagrams
+## Use Case Diagrams
 
