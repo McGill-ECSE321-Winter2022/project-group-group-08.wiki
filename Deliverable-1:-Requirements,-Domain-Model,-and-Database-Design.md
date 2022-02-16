@@ -21,13 +21,11 @@
 5.3 The grocery store software system shall apply a delivery fee to the customers living outside the town borders\
 5.4 The grocery store software system shall keep track of the items which have been sold
 
-## Non-functional System Requirement
+## Non-functional System Requirements
 
-6. The grocery store software system’s database structures shall be optimized in such a way that there are no repeated information saved
-
-7. The grocery store software system’s API shall only return relevant information
-
-8. The grocery store software system shall allow users to add in any amount of quantity desired given that it is available in store
+6. The grocery store software system should return relevant products given user's input in under two seconds.
+7. The grocery store software system should allow users to login in under 2 seconds after pressing the login button.
+8. The grocery store software system's website should load in under 2 seconds.
 
 ## Use Case Diagrams
 
