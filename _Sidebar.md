@@ -4,7 +4,6 @@
 * Design Decisions
 * Requirements Models
 * Domain Modeling
-* Design Decisions
 
 ## Deliverable 2:
 * /na
