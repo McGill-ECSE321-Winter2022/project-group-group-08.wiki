@@ -4,7 +4,8 @@
 * [Design Decisions](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Design-Decisions)
 * [Requirements Models](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Requirements-Models)
 * [Domain Modeling](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Domain-Modeling)
-* [Use-case Diagrams & Specs.](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Use-Case-Diagrams-and-specification)
+* [Requirement Specifications](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Requirement-Specifications)
+* [Use Case Diagrams](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Requirement-Specifications)
 
 ## Deliverable 2:
 * /na
