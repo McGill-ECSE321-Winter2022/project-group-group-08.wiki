@@ -1,4 +1,4 @@
-# - Home
+# - Grocery Store App
 ## Deliverable 1:
 * 1
 * 2
