@@ -1,4 +1,4 @@
-# 1. Requirements Model
+# # 1. Requirements Model
 ## Functional System Requirements
 1. The grocery store software system shall allow users to manage their accounts\
 1.1 The grocery store software system shall allow the owner/employees/users to manage their own account’s settings\
@@ -27,7 +27,7 @@
 7. The grocery store software system shall allow users to login in under 2 seconds after pressing the login button.
 8. The grocery store software system's website shall load in under 2 seconds.
 
-## Use Case Diagrams
+# ## Use Case Diagrams
 ### User Accounts
 1. The grocery store software system shall allow users to manage their accounts
 2. The grocery store software system shall allow the owner to manage the store
