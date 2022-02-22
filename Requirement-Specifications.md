@@ -26,7 +26,32 @@ Alternatives:\
 ***
 
 ### Store Hours
+**Detailed use case:**
+Store owner changing store hours
 
+Scenario: The store owner is trying to change the store's hours
+
+Actors: Employee, Grocery Store System
+
+Preconditions: 
+
+	1.	The account is an employee’s account
+	2.	The employment is not terminated
+
+Main Scenario:
+
+	1.	Employee logins
+	2.	Employee clicks on the account tab
+	3.	Employee selects the range of date which they want to know their working hours
+	4.	The system finds the employee’s schedule
+	5.	The system displays the employee’s schedule
+
+Alternatives:\
+1a: The information entered contains the wrong credentials\
+&emsp;1a1: The system prompts the owner to enter the account information again\
+3a: The employee entered a later start date than the desired end date\
+4a: The schedule for the dates entered have not yet been set\
+&emsp;4a1: The system shows a grayed out column on the days that the schedule has not been set
 ***
 
 ### Store Items
