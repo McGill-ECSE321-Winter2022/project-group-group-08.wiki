@@ -38,7 +38,7 @@
 3. The grocery store software system shall allow the owner to add/update the item’s information (i.e. name, price, quantity, description…)
 <p align="center">
   <img width="500" src="https://user-images.githubusercontent.com/90522173/155138426-7e402671-f27d-4c41-8ce0-7fe32d6780a9.png">
-  <img width="500" src="https://user-images.githubusercontent.com/90522173/155139428-bb9b3ce2-4278-4af0-af38-38b55eeb401a.png">
+  <img width="600" src="https://user-images.githubusercontent.com/90522173/155139428-bb9b3ce2-4278-4af0-af38-38b55eeb401a.png">
 </p>
 
 4. The grocery store software system shall allow employees to manage their hours in the company
@@ -48,8 +48,8 @@
 
 5. The grocery store software system shall allow transactions between the store and customers
 <p align="center">
-  <img width="500" src="https://user-images.githubusercontent.com/90522173/155140407-b27d0285-ccad-4a7f-93e9-d2dc40a45780.png">
-  <img width="500" src="https://user-images.githubusercontent.com/90522173/155140874-001bc0d1-154c-4e17-934f-ca276e3384a9.png">
+  <img width="600" src="https://user-images.githubusercontent.com/90522173/155140407-b27d0285-ccad-4a7f-93e9-d2dc40a45780.png">
+  <img width="600" src="https://user-images.githubusercontent.com/90522173/155140874-001bc0d1-154c-4e17-934f-ca276e3384a9.png">
 </p>
 
 # 2. Domain Model
