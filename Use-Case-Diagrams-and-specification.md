@@ -1,4 +1,3 @@
-# ## Use Case Diagrams
 ### User Accounts
 1. The grocery store software system shall allow users to manage their accounts
 2. The grocery store software system shall allow the owner to manage the store
