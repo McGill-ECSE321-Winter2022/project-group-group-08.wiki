@@ -7,13 +7,13 @@
 * Design Decisions
 
 ## Deliverable 2:
-* pending
+* /na
 
 ## Deliverable 3:
-* ending
+* /na
 
 ## Deliverable 4:
-* tbd
+* /na
 
 
 
