@@ -31,28 +31,26 @@ Store owner changing store hours
 
 Scenario: The store owner is trying to change the store's hours
 
-Actors: Employee, Grocery Store System
+Actors: Owner, Grocery Store System
 
 Preconditions: 
 
-	1.	The account is an employee’s account
-	2.	The employment is not terminated
+	1.	N/A
 
 Main Scenario:
 
-	1.	Employee logins
-	2.	Employee clicks on the account tab
-	3.	Employee selects the range of date which they want to know their working hours
-	4.	The system finds the employee’s schedule
-	5.	The system displays the employee’s schedule
+	1.	Owner logins
+	2.	Owner clicks on the store tab
+	3.	Owner goes to the respective textfield and inputs the new desired hours (each weekday has a specific textfield)
+	4.	Owner confirms the information
+	5.	The system updates the store's hours
+	6.	The system brings the owner back to the store tab
 
 Alternatives:\
-1a: The information entered contains the wrong credentials\
-&emsp;1a1: The system prompts the owner to enter the account information again\
-3a: The employee entered a later start date than the desired end date\
-4a: The schedule for the dates entered have not yet been set\
-&emsp;4a1: The system shows a grayed out column on the days that the schedule has not been set
-***
+3a: The information entered is in the wrong input (ie. 6:00-45:00)\
+&emsp;3a1: The system prompts the owner to enter the hour information again in all the textbooks that have incorrect input\
+4a: The owner does not confirm the information\
+&emsp;4a1: Go back to 3
 
 ### Store Items
 
