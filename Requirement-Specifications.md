@@ -142,6 +142,6 @@ Alternatives:\
 &emsp;2b. Return to step 3\
 3a: The confirmation of receipt cannot be empty\
 &emsp;3a1: The system shall display: “Please confirm your receipt”\
-&emsp;3a2: Return to step 5\
+&emsp;3a2: Return to step 5
 
 
