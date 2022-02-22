@@ -29,7 +29,42 @@
   <img width="600" src="https://user-images.githubusercontent.com/90522173/155139428-bb9b3ce2-4278-4af0-af38-38b55eeb401a.png">
 </p>
 
-**Detailed use case**\
+**Detailed use case**
+Employees managing schedule
+
+Scenario: The owner is trying to add an item
+
+Actors: Owner, Grocery Store System
+
+Preconditions: 
+
+	1.	N/A
+
+Main Scenario:
+
+	1.	Owner logins
+	2.	Owner clicks on the add tab
+	3.	Owner fills in the necessary information of that item (names, price, quantity, description etc.)
+	4.	Owner confirms the information
+	5.	The system adds the item
+	6.	The system brings the owner to the inventory page
+
+
+1a. The information entered contains the wrong credentials
+
+1a.1. The system prompts the owner to enter the account information again
+
+3a. Not all necessary information are filled in correctly
+
+3a.1. The system highlights the information that contains errors
+
+4a. The owner does not confirm the information
+
+4a.1. The system brings the owner back to the adding page
+
+5a. The item already exists and the system prompts the owner to change the item name
+
+5a.1. --> back to step 3
 
 ### Working Hours
 4. The grocery store software system shall allow employees to manage their hours in the company
@@ -40,7 +75,7 @@
 **Detailed use case**
 Employees managing schedule
 
-Scenario: The employe is trying to view their working schedule
+Scenario: The employee is trying to view their working schedule
 
 Actors: Employee, Grocery Store System
 
@@ -58,9 +93,13 @@ Main Scenario:
 	5.	The system displays the employee’s schedule
 
 1a. The information entered contains the wrong credentials
+
 1a.1. The system prompts the user to enter the account information again
+
 3a. The employee entered a later start date than the desired end date
+
 4a. The schedule for the dates entered have not yet been set
+
 4a.1 The system shows a grayed out column on the days that the schedule has not been set
 
 ### Transactions
@@ -69,5 +108,3 @@ Main Scenario:
   <img width="600" src="https://user-images.githubusercontent.com/90522173/155140407-b27d0285-ccad-4a7f-93e9-d2dc40a45780.png">
   <img width="600" src="https://user-images.githubusercontent.com/90522173/155140874-001bc0d1-154c-4e17-934f-ca276e3384a9.png">
 </p>
-
-**Detailed use case**\
