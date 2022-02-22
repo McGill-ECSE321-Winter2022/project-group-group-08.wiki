@@ -11,3 +11,5 @@ The goal of this project is to build a standalone website and android applicatio
 * Joey Koay
 * Joey Liu
 * Kevin Liu
+
+<img width="740" alt="image" src="https://user-images.githubusercontent.com/68878155/155205240-35333140-029d-46e9-8e8e-b38cbc775fe4.png">
