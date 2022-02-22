@@ -41,7 +41,7 @@ Main Scenario:
 
 	1.	Owner logins
 	2.	Owner clicks on the store tab
-	3.	Owner goes to the respective textfield and inputs the new desired hours (each weekday has a specific textfield)
+	3.	Owner edits the respective textfield (each weekday has a specific textfield)
 	4.	Owner confirms the information
 	5.	The system updates the store's hours
 	6.	The system brings the owner back to the store tab
