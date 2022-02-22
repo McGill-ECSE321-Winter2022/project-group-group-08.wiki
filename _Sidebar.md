@@ -1,7 +1,7 @@
 # Grocery Store App
 ## Deliverable 1:
 * Meeting Minutes
-* Design Decisions
+* [Design Decisions](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Design-Decisions)
 * Requirements Models
 * Domain Modeling
 
