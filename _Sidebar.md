@@ -1,5 +1,4 @@
 # Grocery Store App
-***
 ## Deliverable 1:
 * Meeting Minutes
 * Design Decisions
