@@ -28,12 +28,28 @@
 8. The grocery store software system's website shall load in under 2 seconds.
 
 ## Use Case Diagrams
+### Use Case #1
 1. The grocery store software system shall allow users to manage their accounts
 2. The grocery store software system shall allow the owner to manage the store
 <p align="center">
   <img width="800" src="https://user-images.githubusercontent.com/90522173/155142855-65d07631-2db7-48a5-b084-104e23153e1d.png">
 </p>
 
+**Detailed use case**\
+**Title:** Lifecycle of an Customer Account\
+**Actor(s):** Employee, Customer\
+**Requirements:** R1.1, R1.3\
+**Main Scenario:**\
+1: Employee logins to their account\
+2: Employee creates account for a customer\
+3: Customer logins to their account\
+4: Customer deletes their account\
+**Alternatives:**\
+1a: Employee's account is not valid\
+&emsp;1a1: Employee cannot create account for customer\
+2b: Customer account is already created\
+3a: Customer account is banned\
+&emsp;3a1: Customer cannot login
 
 3. The grocery store software system shall allow the owner to add/update the item’s information (i.e. name, price, quantity, description…)
 <p align="center">
