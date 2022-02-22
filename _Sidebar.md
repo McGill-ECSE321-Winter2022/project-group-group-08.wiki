@@ -2,17 +2,14 @@
 ## Deliverable 1:
 * Meeting Minutes
 * Design Decisions
-* 
-* 
-* 
+* Requirements Models
+* Domain Modeling
+* Design Decisions
 
 ## Deliverable 2:
-* 1
-* 2
+* tbd
 ## Deliverable 3:
-* 1
-* 2
+* tbd
 Deliverable 4:
-* 1
-* 2
+* tbd
 
