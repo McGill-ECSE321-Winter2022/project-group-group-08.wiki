@@ -1,9 +1,5 @@
 ### User Accounts
 1. The grocery store software system shall allow users to manage their accounts
-2. The grocery store software system shall allow the owner to manage the store
-<p align="center">
-  <img width="800" src="https://user-images.githubusercontent.com/90522173/155142855-65d07631-2db7-48a5-b084-104e23153e1d.png">
-</p>
 
 **Detailed use case**\
 **Title:** Lifecycle of an Customer Account\
@@ -20,6 +16,11 @@
 2b: Customer account is already created\
 3a: Customer account is banned\
 &emsp;3a1: Customer cannot login
+
+2. The grocery store software system shall allow the owner to manage the store
+<p align="center">
+  <img width="800" src="https://user-images.githubusercontent.com/90522173/155142855-65d07631-2db7-48a5-b084-104e23153e1d.png">
+</p>
 
 ### Store Items
 3. The grocery store software system shall allow the owner to add/update the item’s information (i.e. name, price, quantity, description…)
