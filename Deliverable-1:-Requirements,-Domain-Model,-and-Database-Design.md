@@ -84,3 +84,7 @@
 </p>
 
 ## Key Decisions
+
+# 3. Meeting Minutes
+
+# 4. Design Decisions
