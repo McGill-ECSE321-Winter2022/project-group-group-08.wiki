@@ -48,7 +48,7 @@ Main Scenario:
 
 Alternatives:\
 3a: The information entered is in the wrong input (ie. 6:00-45:00)\
-&emsp;3a1: The system prompts the owner to enter the hour information again in all the textbooks that have incorrect input\
+&emsp;3a1: The system prompts the owner to enter the hour information again in all the textfields that have incorrect input\
 4a: The owner does not confirm the information\
 &emsp;4a1: Go back to 3
 
