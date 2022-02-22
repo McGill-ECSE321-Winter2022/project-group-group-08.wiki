@@ -118,3 +118,30 @@ Alternatives:\
 ***
 
 ### Transactions
+**Detailed use case:**
+Customer wants to select and buy items
+
+Scenario: Any customer should be able to make a transaction. They will need to select an item then add it into the cart. Once every item the customer wants is in the cart, they will need to select the order type and make a payment. A unique transaction info will be generated automatically.
+Actors: Customer, Grocery Store System
+
+Main Scenario:
+
+	1.	The customer selects wanted item. 
+	2.	The customer adds the item into cart. 
+	3.	The customer chooses type of order.
+	4.	The system generates a receipt for the customer. 
+	5.	The customer confirms the receipt.
+	6.	The customer makes a transaction for the order. 
+
+Alternatives:\
+1a: The wanted item must be selected while adding to cart\
+&emsp;1a. The system shall display: “Please select an item”\
+&emsp;1b. Return to step 1\
+2a: The customer must choose the type of the order\
+&emsp;2a. The system shall display: “Please select a preferred order type”\
+&emsp;2b. Return to step 3\
+3a: The confirmation of receipt cannot be empty\
+&emsp;3a1: The system shall display: “Please confirm your receipt”\
+&emsp;3a2: Return to step 5\
+
+
