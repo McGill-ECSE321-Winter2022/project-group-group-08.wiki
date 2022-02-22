@@ -37,7 +37,31 @@
   <img width="800" src="https://user-images.githubusercontent.com/90522173/155142980-f3855883-3f9f-4da6-9a24-8e1b106860d5.png">
 </p>
 
-**Detailed use case**\
+**Detailed use case**
+Employees managing schedule
+
+Scenario: The employe is trying to view their working schedule
+
+Actors: Employee, Grocery Store System
+
+Preconditions: 
+
+	1.	The account is an employee’s account
+	2.	The employment is not terminated
+
+Main Scenario:
+
+	1.	Employee logins
+	2.	Employee clicks on the account tab
+	3.	Employee selects the range of date which they want to know their working hours
+	4.	The system finds the employee’s schedule
+	5.	The system displays the employee’s schedule
+
+1a. The information entered contains the wrong credentials
+1a.1. The system prompts the user to enter the account information again
+3a. The employee entered a later start date than the desired end date
+4a. The schedule for the dates entered have not yet been set
+4a.1 The system shows a grayed out column on the days that the schedule has not been set
 
 ### Transactions
 5. The grocery store software system shall allow transactions between the store and customers
