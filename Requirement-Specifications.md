@@ -78,9 +78,9 @@ Alternatives:\
 1a: The information entered contains the wrong credentials\
 &emsp;1a1: The system prompts the owner to enter the account information again\
 3a: Not all necessary information are filled in correctly\
-&emsp;3a1: The system highlights the information that contains errors
+&emsp;3a1: The system highlights the information that contains errors\
 4a: The owner does not confirm the information\
-&emsp;4a1: The system brings the owner back to the adding page
+&emsp;4a1: The system brings the owner back to the adding page\
 5a: The item already exists and the system prompts the owner to change the item name\
 &emsp;5a1: back to step 3
 
