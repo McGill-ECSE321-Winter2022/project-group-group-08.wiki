@@ -28,14 +28,29 @@
 8. The grocery store software system's website should load in under 2 seconds.
 
 ## Use Case Diagrams
-1. The grocery store software system shall allow users to manage their accounts\
-![image](https://user-images.githubusercontent.com/90522173/155061117-4461b5bc-07a3-400c-80a6-d36b7bd8641f.png)
-
-2. The grocery store software system shall allow the owner to manage the store\
+1. The grocery store software system shall allow users to manage their accounts
+2. The grocery store software system shall allow the owner to manage the store
+<img src="https://user-images.githubusercontent.com/90522173/155061117-4461b5bc-07a3-400c-80a6-d36b7bd8641f.png" width="600" />
 
 3. The grocery store software system shall allow the owner to add/update the item’s information (i.e. name, price, quantity, description…)
+<p align="center">
+  <img width="600" src="https://user-images.githubusercontent.com/90522173/155138426-7e402671-f27d-4c41-8ce0-7fe32d6780a9.png">
+  <img width="600" src="https://user-images.githubusercontent.com/90522173/155139428-bb9b3ce2-4278-4af0-af38-38b55eeb401a.png">
+</p>
 
-4. The grocery store software system shall allow employees to manage their hours in the company\
+4. The grocery store software system shall allow employees to manage their hours in the company
+<p align="center">
+  <img width="800" src="https://user-images.githubusercontent.com/90522173/155139664-aa6c6d61-cda9-4c45-8dda-c1a8f6c0d59e.png">
+</p>
+
+5. The grocery store software system shall allow transactions between the store and customers
+<p align="center">
+  <img width="600" src="https://user-images.githubusercontent.com/90522173/155140407-b27d0285-ccad-4a7f-93e9-d2dc40a45780.png">
+  <img width="600" src="https://user-images.githubusercontent.com/90522173/155140874-001bc0d1-154c-4e17-934f-ca276e3384a9.png">
+</p>
+
 # 2. Domain Model
 The UML class diagram should be included here.
-![image](https://user-images.githubusercontent.com/90522173/155060929-e0c2e3e4-c674-46a6-b7c7-d21a159be6b4.png)
+<p align="center">
+  <img width="1200" src="https://user-images.githubusercontent.com/90522173/155060929-e0c2e3e4-c674-46a6-b7c7-d21a159be6b4.png">
+</p>
