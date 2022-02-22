@@ -23,9 +23,9 @@
 
 ## Non-functional System Requirements
 
-6. The grocery store software system should return relevant products given user's input in under two seconds.
-7. The grocery store software system should allow users to login in under 2 seconds after pressing the login button.
-8. The grocery store software system's website should load in under 2 seconds.
+6. The grocery store software system shall return relevant products given user's input in under two seconds.
+7. The grocery store software system shall allow users to login in under 2 seconds after pressing the login button.
+8. The grocery store software system's website shall load in under 2 seconds.
 
 ## Use Case Diagrams
 1. The grocery store software system shall allow users to manage their accounts
