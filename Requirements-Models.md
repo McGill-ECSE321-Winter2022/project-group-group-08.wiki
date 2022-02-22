@@ -1,4 +1,3 @@
-# # 1. Requirements Model
 ## Functional System Requirements
 1. The grocery store software system shall allow users to manage their accounts\
 1.1 The grocery store software system shall allow the owner/employees/users to manage their own account’s settings\
