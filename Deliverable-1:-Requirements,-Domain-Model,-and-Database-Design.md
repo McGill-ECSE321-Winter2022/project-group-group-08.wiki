@@ -28,7 +28,7 @@
 8. The grocery store software system's website shall load in under 2 seconds.
 
 ## Use Case Diagrams
-### Use Case #1
+### User Accounts
 1. The grocery store software system shall allow users to manage their accounts
 2. The grocery store software system shall allow the owner to manage the store
 <p align="center">
@@ -51,25 +51,34 @@
 3a: Customer account is banned\
 &emsp;3a1: Customer cannot login
 
+### Store Items
 3. The grocery store software system shall allow the owner to add/update the item’s information (i.e. name, price, quantity, description…)
 <p align="center">
   <img width="500" src="https://user-images.githubusercontent.com/90522173/155138426-7e402671-f27d-4c41-8ce0-7fe32d6780a9.png">
   <img width="600" src="https://user-images.githubusercontent.com/90522173/155139428-bb9b3ce2-4278-4af0-af38-38b55eeb401a.png">
 </p>
 
+**Detailed use case**\
+
+### Working Hours
 4. The grocery store software system shall allow employees to manage their hours in the company
 <p align="center">
   <img width="800" src="https://user-images.githubusercontent.com/90522173/155142980-f3855883-3f9f-4da6-9a24-8e1b106860d5.png">
 </p>
 
+**Detailed use case**\
+
+### Transactions
 5. The grocery store software system shall allow transactions between the store and customers
 <p align="center">
   <img width="600" src="https://user-images.githubusercontent.com/90522173/155140407-b27d0285-ccad-4a7f-93e9-d2dc40a45780.png">
   <img width="600" src="https://user-images.githubusercontent.com/90522173/155140874-001bc0d1-154c-4e17-934f-ca276e3384a9.png">
 </p>
 
+**Detailed use case**\
+
 # 2. Domain Model
-The UML class diagram should be included here.
+The UML class diagram
 <p align="center">
   <img width="1200" src="https://user-images.githubusercontent.com/90522173/155060929-e0c2e3e4-c674-46a6-b7c7-d21a159be6b4.png">
 </p>
