@@ -9,13 +9,13 @@
 * [Use-case Diagrams](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Use-case-Diagrams)
 
 ## Deliverable 2:
-* /na
+* n/a
 
 ## Deliverable 3:
-* /na
+* n/a
 
 ## Deliverable 4:
-* /na
+* n/a
 
 
 
