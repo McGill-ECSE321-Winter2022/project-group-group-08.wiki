@@ -1,4 +1,5 @@
-# [Grocery Store App](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki)
+# Grocery Store App
+[Home](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki)
 ## Deliverable 1:
 * [Meeting Minutes](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Meeting-Minutes)
 * [Design Decisions](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Design-Decisions)
