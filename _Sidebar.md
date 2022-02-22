@@ -7,9 +7,9 @@
 * Design Decisions
 
 ## Deliverable 2:
-* tbd
+* pending
 ## Deliverable 3:
-* tbd
-Deliverable 4:
+* ending
+## Deliverable 4:
 * tbd
 
