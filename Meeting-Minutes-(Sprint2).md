@@ -7,10 +7,15 @@ Aigiarn Cheuk, Selina Gao, Joey Koay, Joey Liu, Kevin Liu
 ### Meeting Minutes
 * Task split up the classes as following
 > Aigiarn Cheuk: Customer, Employee
+
 > Mihail Calitoiu: Receipt, UserRole
+
 > Selina Gao: GroceryStoreSystem, Manager
+
 > Joey Koay: Item, Quantity
+
 > Joey Liu: Person, Account
+
 > Kevin Liu: Cart, BusinessHours
 ### Action Items
 * Do DTO, Controllers, Services
