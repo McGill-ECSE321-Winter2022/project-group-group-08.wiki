@@ -9,7 +9,9 @@
 * [Use-case Diagrams](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Use-case-Diagrams)
 
 ## Deliverable 2:
-* n/a
+* [Meeting Minutes](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Meeting-Minutes-(Sprint2))
+* [RESTful Service Endpoints](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/RESTful-Service-Endpoints)
+* [Software Quality Assurance](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Software-Quality-Assurance)
 
 ## Deliverable 3:
 * n/a
