@@ -7,10 +7,10 @@
 |Customer||
 |Employee||
 |GroceryStoreSystem||
-|Item|100%|
+|Item|97.9%|
 |Manager||
 |Person||
-|Quantity|100%|
+|Quantity|95.9%|
 |Receipt||
 |UserRole||
 
