@@ -1,17 +1,17 @@
 ### Test Coverage
 | Class | Code Coverage |
 | ---- | ----|
-|Account||
+|Account|80.2%|
 |BusinessHour||
-|Cart||
-|Customer||
-|Employee||
+|Cart|81.7%|
+|Customer|100%|
+|Employee|85.2%|
 |GroceryStoreSystem|100%|
 |Item|97.9%|
-|Manager||
-|Person||
+|Manager|97.9%|
+|Person|81.0%|
 |Quantity|95.9%|
-|Receipt||
+|Receipt|92.1%|
 |UserRole||
 
 ### Integration Test
