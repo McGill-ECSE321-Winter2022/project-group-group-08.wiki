@@ -6,7 +6,7 @@
 |Cart||
 |Customer||
 |Employee||
-|GroceryStoreSystem||
+|GroceryStoreSystem|100%|
 |Item|97.9%|
 |Manager||
 |Person||
