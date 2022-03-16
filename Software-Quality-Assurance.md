@@ -1,7 +1,7 @@
 ### Test Coverage
 | Class | Code Coverage |
 | ---- | ----|
-|Account|80.2%|
+|Account|80.6%|
 |BusinessHour||
 |Cart|81.7%|
 |Customer|100%|
@@ -9,7 +9,7 @@
 |GroceryStoreSystem|100%|
 |Item|97.9%|
 |Manager|97.9%|
-|Person|81.0%|
+|Person|81.3%|
 |Quantity|95.9%|
 |Receipt|92.1%|
 |UserRole||
