@@ -50,13 +50,20 @@ Quantity
 | Patch | Update | /quantity/{id} | int count, int itemId, int cartId | QuantityDto | 
 | Delete | Delete | /quantity/delete/{id} | - | QuantityDto | 
 
+Manager
+| Mapping | Description | URL | Request Parameters | Return |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Post | Create | /manager/ | string personEmail | ManagerDto | 
+| Get | Read by id | /manager/{id} | - | ManagerDto | 
+| Patch | Update | /manager/update/{id} | int id, string personEmail | ManagerDto | 
+| Delete | Delete | /manager/delete/{id} | - | ManagerDto | 
+
 Cart
 | Mapping | Description | URL | Request Parameters | Return |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | Post | Create | /cart/ | Date date, String username | CartDto | 
 | Get | Read by id | /cart/{id} | - | CartDto | 
 | Get | Read all | /cart/all | - | List\<CartDto\> |
-| Get | Read all quantities associated with item id| /quantity/itemId/{itemId} | - | List\<CartDto\> |
-| Get | Read all quantities associated with cart id| /quantity/cartId/{cartId} | - | List\<CartDto\> |
-| Patch | Update | /quantity/{id} | int count, int itemId, int cartId | CartDto | 
+| Get | Read all carts associated with account id| /cart/accountId/{accountId} | - | List\<CartDto\> |
+| Patch | Update | /cart/update/{id} | int count, int itemId, int cartId | CartDto | 
 | Delete | Delete | /cart/delete/{id} | - | CartDto | 
