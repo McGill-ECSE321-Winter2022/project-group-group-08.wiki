@@ -31,9 +31,9 @@ Customer
 | Post | Create | /customer | TierClass tierClass, boolean ban, String personEmail | CustomerDto | 
 | Patch| Update | /customer/update/{id} | int id, TierClass tierClass, boolean ban, String personEmail | CustomerDto | 
 | Get| Read by id | /customer/{id} | int id | CustomerDto | 
-| Get| Read all | /getAllCustomers | - | List\<CustomerDto\> | 
-| Get| Read all by tier | /getAllCustomersByTier | TierClass tier | List\<CustomerDto\> | 
-| Get| Read all by ban | /getAllCustomersByBan | boolean ban | List\<CustomerDto\> | 
+| Get| Read all | /allCustomers | - | List\<CustomerDto\> | 
+| Get| Read all by tier | /allCustomersByTier | TierClass tier | List\<CustomerDto\> | 
+| Get| Read all by ban | /allCustomersByBan | boolean ban | List\<CustomerDto\> | 
 | Delete| Delete | /customer/delete/{id} | int id | CustomerDto | 
 
 Item
