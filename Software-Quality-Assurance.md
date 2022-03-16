@@ -1,3 +1,5 @@
+### Test Coverage Objective
+Our team's goal is to have a code coverage of at least 80% in each classes. As seen below, this goal was achieved. Across all classes, we have an average of X% code coverage. 
 ### Test Coverage
 | Class | Code Coverage |
 | ---- | ----|
