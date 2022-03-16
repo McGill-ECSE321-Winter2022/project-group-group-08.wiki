@@ -2,7 +2,7 @@
 | Class | Code Coverage |
 | ---- | ----|
 |Account|80.6%|
-|BusinessHour||
+|BusinessHour|80.4%|
 |Cart|81.7%|
 |Customer|100%|
 |Employee|85.2%|
