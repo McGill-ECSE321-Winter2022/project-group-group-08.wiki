@@ -31,6 +31,11 @@ Item
 | Post | Create | /item/ | String name, int price, int point, int returnPolicy, boolean pickup, int inStoreQuantity | ItemDto | 
 | Get | Read by id | /item/{id} | - | ItemDto | 
 | Get | Read all | /item/all | - | List\<ItemDto\> |
+| Get | Read all items with name that contains X| /item/name/{name} | - | List\<ItemDto\> |
+| Get | Read all items with a given price range| /item/price/{minPrice}/{maxPrice} | - | List\<ItemDto\> |
+| Get | Read all items with a given point range| /item/point/{minPoint}/{maxPoint} | - | List\<ItemDto\> |
+| Get | Read all items with a given return policy range| /item/returnPolicy/{minReturnPolicy}/{maxReturnPolicy} | - | List\<ItemDto\> |
+| Get | Read all items with a given in store quantity range| /item/inStoreQuantity/{minInStoreQuantity}/{maxInStoreQuantity} | - | List\<ItemDto\> |
 | Patch | Update | /item/{id} | String name, int price, int point, int returnPolicy, boolean pickup, int inStoreQuantity | ItemDto | 
 | Delete | Delete | /item/delete/{id} | - | boolean | 
 
@@ -40,5 +45,7 @@ Quantity
 | Post | Create | /quantity/ | int count, int itemId, int cartId | QuantityDto | 
 | Get | Read by id | /quantity/{id} | - | QuantityDto | 
 | Get | Read all | /quantity/all | - | List\<QuantityDto\> |
+| Get | Read all quantities associated with item id| /quantity/itemId/{itemId} | - | List\<QuantityDto\> |
+| Get | Read all quantities associated with cart id| /quantity/cartId/{cartId} | - | List\<QuantityDto\> |
 | Patch | Update | /quantity/{id} | int count, int itemId, int cartId | QuantityDto | 
 | Delete | Delete | /quantity/delete/{id} | - | QuantityDto | 
