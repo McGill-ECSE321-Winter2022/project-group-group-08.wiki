@@ -1,3 +1,30 @@
+Person
+| Mapping | Description | URL | Request Parameters | Return |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Post | Create | /createPerson/{email} | String firstName, String lastName, String phoneNum, String address | PersonDto | 
+| Get | Read by id | /getPersonByEmail/{email} | - | PersonDto | 
+| Get | Read by firstName | /getPersonsByFirstName/{firstName} | - | List\<PersonDto\> | 
+| Get | Read by lastName | /getPersonsByLastName/{lastName} | - | List\<PersonDto\> | 
+| Get | Read by address | /getPersonsByAddress/{address} | - | List\<PersonDto\> |
+| Get | Read all | /getAllPersons | - | List\<PersonDto\> |
+| Put | Update | /updatePerson/{email} | String firstName, String lastName, String phoneNum, String address | PersonDto | 
+| Delete | Delete | /deletePerson/{email} | - | PersonDto | 
+| Delete | Delete all | /deleteAllPersons | - | List\<PersonDto\>| 
+
+Account
+| Mapping | Description | URL | Request Parameters | Return |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Post | Create | /createAccount/{username} | String password, boolean inTown, int totalPoints, String personEmail | AccountDto | 
+| Get | Read by id | /getAccountByUsername/{username} | - | AccountDto | 
+| Get | Login | /loginAccount | - | AccountDto | 
+| Get | Read all | /getAllAccounts | - | List\<AccountDto\> |
+| Get | Read account with word | /getAccountByUsernameContaining/{word} | - | List\<AccountDto\> |
+| Get | Read account with points between | /getAccountsByTotalPointsBetween/{minPoints}/{maxPoints} | - | List\<AccountDto\> |
+| Get | Read account with points between | /getAccountsInTown/{inTown} | - | List\<AccountDto\> |
+| Put| Update | /updateAccount/{username} | String password, boolean inTown, int totalPoints, String personEmail | AccountDto | 
+| Delete | Delete | /deleteAccount/{username} | - | AccountDto |
+| Delete | Delete | /deleteAllAccounts | - | AccountDto | 
+
 Item
 | Mapping | Description | URL | Request Parameters | Return |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
