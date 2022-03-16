@@ -1,20 +1,20 @@
 ### Test Coverage Objective
-Our team's goal is to have a code coverage of at least 80% in each classes. As seen below, this goal was achieved. Across all classes, we have an average of X% code coverage. 
+Our team's goal is to have a code coverage of at least 80% in each classes. As seen below, this goal was achieved. Across all classes, we have an average of 86.36% code coverage per service. 
 ### Test Coverage
 | Class | Code Coverage |
 | ---- | ----|
-|Account|80.4%|
+|Account|80.6%|
 |BusinessHour|80.4%|
 |Cart|81.7%|
-|Customer|100%|
-|Employee|85.2%|
+|Customer|88.5%|
+|Employee|81.5%|
 |GroceryStoreSystem|100%|
 |Item|97.9%|
-|Manager|97.9%|
-|Person|80.6%|
-|Quantity|95.9%|
-|Receipt|92.1%|
-|UserRole||
+|Manager|84.9%|
+|Person|81.4%|
+|Quantity|96.1%|
+|Receipt|82.7%|
+|UserRole|80.6%|
 
 ### Integration Test
 The backend services were all successfully executed using a third party application (Postman). The images of each RESTful service can be found in [this folder]. These pictures also provide us a visual representation of the expected parameters of each RESTful service.
