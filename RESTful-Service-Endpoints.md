@@ -49,3 +49,14 @@ Quantity
 | Get | Read all quantities associated with cart id| /quantity/cartId/{cartId} | - | List\<QuantityDto\> |
 | Patch | Update | /quantity/{id} | int count, int itemId, int cartId | QuantityDto | 
 | Delete | Delete | /quantity/delete/{id} | - | QuantityDto | 
+
+Cart
+| Mapping | Description | URL | Request Parameters | Return |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Post | Create | /cart/ | Date date, String username | CartDto | 
+| Get | Read by id | /cart/{id} | - | CartDto | 
+| Get | Read all | /cart/all | - | List\<CartDto\> |
+| Get | Read all quantities associated with item id| /quantity/itemId/{itemId} | - | List\<CartDto\> |
+| Get | Read all quantities associated with cart id| /quantity/cartId/{cartId} | - | List\<CartDto\> |
+| Patch | Update | /quantity/{id} | int count, int itemId, int cartId | CartDto | 
+| Delete | Delete | /cart/delete/{id} | - | CartDto | 
