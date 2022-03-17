@@ -1,14 +1,14 @@
 ### Test Coverage Objective
-Our team's goal is to have a code coverage of at least 80% in each classes. As seen below, this goal was achieved. Across all classes, we have an average of 86.36% code coverage per service. 
+Our team's goal is to have a code coverage of at least 80% in each classes. As seen below, this goal was achieved. Across all classes, we have an average of 86.5% code coverage per service. 
 ### Test Coverage
 | Class | Code Coverage |
 | ---- | ----|
-|Account|80.6%|
-|BusinessHour|80.4%|
-|Cart|81.7%|
+|Account|80.3%|
+|BusinessHour|83.9%|
+|Cart|86.7%|
 |Customer|88.5%|
 |Employee|81.5%|
-|GroceryStoreSystem|100%|
+|GroceryStoreSystem|90.0%|
 |Item|97.9%|
 |Manager|84.9%|
 |Person|81.4%|
