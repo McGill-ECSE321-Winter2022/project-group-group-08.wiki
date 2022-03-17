@@ -45,6 +45,12 @@ Employee
 | Get| Read all | /allEmployees | - | List\<EmployeeDto\> | 
 | Delete| Delete | /employee /delete/{id} | int id | EmployeeDto | 
 
+UserRole
+| Mapping | Description | URL | Request Parameters | Return |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Get| Read by id | /getRoleById /{id} | int id | UserRoleDto | 
+| Get| Read all | /getAllUserRoles | - | List\<UserRoleDto\> | 
+
 Item
 | Mapping | Description | URL | Request Parameters | Return |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
