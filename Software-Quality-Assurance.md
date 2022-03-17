@@ -17,4 +17,4 @@ Our team's goal is to have a code coverage of at least 80% in each classes. As s
 |UserRole|80.6%|
 
 ### Integration Test
-The backend services were all successfully executed using a third party application (Postman). The images of each RESTful service can be found in [this folder]. These pictures also provide us a visual representation of the expected parameters of each RESTful service.
+The backend services were all successfully executed using a third party application (Postman). The images of each RESTful service can be found in [this folder](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/tree/main/POSTMAN). These pictures also provide us a visual representation of the expected parameters of each RESTful service.
