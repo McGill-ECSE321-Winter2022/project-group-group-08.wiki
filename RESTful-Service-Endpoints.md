@@ -105,3 +105,15 @@ BusinessHour
 | Get | Read all | /businesshour/all | - | List\<BusinessHourDto\> |
 | Patch | Update | /businesshour/update/{id} | int id, Weekday day, Boolean working, String storeName, int employeeId, Time startTime, Time endTime | BusinessHourDto | 
 | Delete | Delete | /businesshour/delete/{id} | - | BusinessHourDto |
+
+Receipt
+| Mapping | Description | URL | Request Parameters | Return |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Post | Create | /receipt/ | int cartid, ReceiptStatus receiptStatus, ReceiptType receiptType| ReceiptDto | 
+| Get | Read by id | /receipt/{id} | - | ReceiptDto | 
+| Get | Read all | /receipt/all | - | List\<ReceiptDto\> |
+| Get | Read all receipt associated with receipt status| /receipt/getWithStatus | - | List\<ReceiptDto\> |
+| Get | Read all receipt associated with receipt type| /receipt/getWithType | - | List\<ReceiptDto\> |
+| Get | Read all receipt associated with receipt status and type| /receipt/getWithTypeAndStatus | - | List\<ReceiptDto\> |
+| Patch | Update | /receipt/update/{id} | int receiptNum, int cartid, ReceiptStatus receiptStatus, ReceiptType receiptType | ReceiptDto | 
+| Delete | Delete | /receipt/delete/{id} | - | ReceiptDto | 
