@@ -118,8 +118,8 @@ Receipt
 | Post | Create | /receipt/ | int cartid, ReceiptStatus receiptStatus, ReceiptType receiptType| ReceiptDto | 
 | Get | Read by id | /receipt/{id} | - | ReceiptDto | 
 | Get | Read all | /receipt/all | - | List\<ReceiptDto\> |
-| Get | Read all receipt associated with receipt status| /receipt/getWithStatus | - | List\<ReceiptDto\> |
-| Get | Read all receipt associated with receipt type| /receipt/getWithType | - | List\<ReceiptDto\> |
-| Get | Read all receipt associated with receipt status and type| /receipt/getWithTypeAndStatus | - | List\<ReceiptDto\> |
+| Get | Read all receipt associated with receipt status| /receipt/getWithStatus | ReceiptStatus status | List\<ReceiptDto\> |
+| Get | Read all receipt associated with receipt type| /receipt/getWithType | ReceiptType type | List\<ReceiptDto\> |
+| Get | Read all receipt associated with receipt status and type| /receipt/getWithTypeAndStatus | ReceiptStatus status, ReceiptType type | List\<ReceiptDto\> |
 | Patch | Update | /receipt/update/{id} | int receiptNum, int cartid, ReceiptStatus receiptStatus, ReceiptType receiptType | ReceiptDto | 
 | Delete | Delete | /receipt/delete/{id} | - | ReceiptDto | 
