@@ -95,3 +95,13 @@ GroceryStoreSystem
 | Get | Read by store name | /grocerystoresystem/{storename} | - | GroceryStoreSystemDto| 
 | Patch | Update | /grocerystoresystem/update/{storename} | String address, int employeeDiscount | GroceryStoreSystemDto| 
 | Delete | Delete | /grocerystoresystem/delete/{storename} | - | GroceryStoreSystemDto| 
+
+BusinessHour
+| Mapping | Description | URL | Request Parameters | Return |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Post | Create | /businesshour/emloyee | Weekday day, Boolean working, int employeeId, Time startTime, Time endTime | BusinessHourDto | 
+| Post | Create | /businesshour/groeryStoreSystem | Weekday day, Boolean working, String name, Time startTime, Time endTime | BusinessHourDto | 
+| Get | Read by id | /businesshour/{id} | - | BusinessHourDto | 
+| Get | Read all | /businesshour/all | - | List\<BusinessHourDto\> |
+| Patch | Update | /businesshour/update/{id} | int id, Weekday day, Boolean working, String storeName, int employeeId, Time startTime, Time endTime | BusinessHourDto | 
+| Delete | Delete | /businesshour/delete/{id} | - | BusinessHourDto |
