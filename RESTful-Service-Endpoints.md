@@ -36,6 +36,15 @@ Customer
 | Get| Read all by ban | /allCustomersByBan | boolean ban | List\<CustomerDto\> | 
 | Delete| Delete | /customer/delete/{id} | int id | CustomerDto | 
 
+Employee
+| Mapping | Description | URL | Request Parameters | Return |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Post | Create | /employee | String personEmail | EmployeeDto | 
+| Patch| Update | /employee /update/{id} | int id, String personEmail | EmployeeDto | 
+| Get| Read by id | /employee /{id} | int id | EmployeeDto | 
+| Get| Read all | /allEmployees | - | List\<EmployeeDto\> | 
+| Delete| Delete | /employee /delete/{id} | int id | EmployeeDto | 
+
 Item
 | Mapping | Description | URL | Request Parameters | Return |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
