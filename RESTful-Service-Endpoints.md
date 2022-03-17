@@ -87,3 +87,11 @@ Cart
 | Get | Read all carts associated with account id| /cart/accountId/{accountId} | - | List\<CartDto\> |
 | Patch | Update | /cart/update/{id} | int count, int itemId, int cartId | CartDto | 
 | Delete | Delete | /cart/delete/{id} | - | CartDto | 
+
+GroceryStoreSystem
+| Mapping | Description | URL | Request Parameters | Return |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Post | Create | /grocerystoresystem/ | String storename, String address, int employeeDiscount| GroceryStoreSystemDto | 
+| Get | Read by store name | /grocerystoresystem/{storename} | - | GroceryStoreSystemDto| 
+| Patch | Update | /grocerystoresystem/update/{storename} | String address, int employeeDiscount | GroceryStoreSystemDto| 
+| Delete | Delete | /grocerystoresystem/delete/{storename} | - | GroceryStoreSystemDto| 
