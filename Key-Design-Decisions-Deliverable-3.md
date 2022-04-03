@@ -1,0 +1,1 @@
+The pages were split into hard and easy pages according to the architecture model. As a rough layout, there is a browse, cart, login, profile/change profile, shift management, view shifts, inventory management, account management and store management main functional components that are interconnected between them.
