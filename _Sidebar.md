@@ -14,7 +14,8 @@
 * [Software Quality Assurance](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Software-Quality-Assurance)
 
 ## Deliverable 3:
-* n/a
+* [Meeting Minutes]
+* [Key Design Decisions]
 
 ## Deliverable 4:
 * n/a
