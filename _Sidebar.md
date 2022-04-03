@@ -16,6 +16,7 @@
 ## Deliverable 3:
 * [Meeting Minutes](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Meeting-Minutes-Deliverable-3)
 * [Key Design Decisions]
+* [Architecture Model]
 
 ## Deliverable 4:
 * n/a
