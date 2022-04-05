@@ -32,7 +32,7 @@ Aigiarn Cheuk, Selina Gao, Joey Koay, Joey Liu, Kevin Liu, Mihail Calitoiu
 * Finish frontend integration with backend
 * Finish web frontend implementation
 
-### Deliverable 3 info:
+## Deliverable 3 info:
 Admin account
 * username: BigBoss
 * password: I am the best
