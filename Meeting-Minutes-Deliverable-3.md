@@ -34,5 +34,5 @@ Aigiarn Cheuk, Selina Gao, Joey Koay, Joey Liu, Kevin Liu, Mihail Calitoiu
 
 ### Deliverable 3 info:
 Admin account
-*username: BigBoss
-*password: I am the best
+* username: BigBoss
+* password: I am the best
