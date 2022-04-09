@@ -36,3 +36,5 @@ Aigiarn Cheuk, Selina Gao, Joey Koay, Joey Liu, Kevin Liu, Mihail Calitoiu
 Admin account
 * username: BigBoss
 * password: I am the best
+* Frontend App: https://grocerystore-frontend2-22ws.herokuapp.com/#/
+* Backend App: https://grocerystore-backend2-22ws.herokuapp.com/
