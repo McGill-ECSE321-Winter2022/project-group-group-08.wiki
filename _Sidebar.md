@@ -19,7 +19,8 @@
 * [Architecture Model](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Architecture-Modeling)
 
 ## Deliverable 4:
-* n/a
+* [Meeting Minutes](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Meeting-Minutes-Deliverable-4)
+* [Key Design Decisions](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Key-Design-Decision-Deliverable-4)
 
 
 
