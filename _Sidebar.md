@@ -18,6 +18,7 @@
 * [Key Design Decisions](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Key-Design-Decisions-Deliverable-3)
 * [Architecture Model](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Architecture-Modeling)
 * [Login Credential](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Login-Credential)
+* [Deployment](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Deployment)
 
 
 ## Deliverable 4:
