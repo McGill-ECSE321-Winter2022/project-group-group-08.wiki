@@ -1,21 +1,25 @@
+If any issue arises, please contact **(873) 354-3761**
+
 ## Windows Setup
 1. cd into the IonicFrontend Folder in terminal
-2. run `npm run build` in terminal
-3. Setting up Capacitor
+2. run `npm install` in terminal
+3. run `npm run build`
+4. Setting up Capacitor
 * (If you don't have @capacitor installed) run `npm install @capacitor/android` 
 * (If you have @capacitor installed) Replace the sdk directory path by modifying the line with `sdk.dir` in `GroceryStore-IonicFrontend > android > local properties`
-4. run `npx cap open android`
+5. run `npx cap open android`
 > if it does not run, check your Gradle JDK version in Android Studio. Ensure that it is version 11. Downgrade it by going to `File > Settings > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK`
 > Wait until Gradle finish compiling
-5. Run the app on the simulator by clicking "Start" (green triangle) 
+6. Run the app on the simulator by clicking "Start" (green triangle) 
 
 ## Mac Setup
 1. cd into the IonicFrontend Folder in terminal
-2. run `npm run build` in terminal
-3. Setting up Capacitor
+2. run `npm install` in terminal
+3. run `npm run build`
+4. Setting up Capacitor
 * (If you don't have @capacitor installed) run `npm install @capacitor/android` 
 * (If you have @capacitor installed) Replace the sdk directory path by modifying the line with `sdk.dir` in `GroceryStore-IonicFrontend > android > local properties`
-4. run `npx cap open android`
+5. run `npx cap open android`
 > if it does not run, check your Gradle JDK version in Android Studio. Ensure that it is version 11. Downgrade it by going to `Android Studio > Preferences > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK`
 > Wait until Gradle finish compiling
-5. Run the app on the simulator by clicking "Start" (green triangle) 
+6. Run the app on the simulator by clicking "Start" (green triangle) 
