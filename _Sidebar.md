@@ -25,6 +25,6 @@
 * [Key Design Decisions](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Key-Design-Decision-Deliverable-4)
 * [Android Simulator Set Up](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Android-Mobile-App-Simulator-Set-Up)
 * [Login Credential](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Login-Credential)
-
+* [Page Implemented](https://github.com/McGill-ECSE321-Winter2022/project-group-group-08/wiki/Android-Pages)
 
 ***
