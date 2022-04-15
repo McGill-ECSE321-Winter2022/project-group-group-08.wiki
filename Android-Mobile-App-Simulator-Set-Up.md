@@ -28,5 +28,7 @@ If any issue arises, please contact **(873) 354-3761**
 > Wait until Gradle finish compiling
 8. Run the app on the simulator by clicking "Start" (green triangle) 
 
+
+### Figure 1
 <img width="847" alt="image" src="https://user-images.githubusercontent.com/58315852/163504764-3c47122f-e614-42ae-a4f1-7e1407a2c44f.png">
 
