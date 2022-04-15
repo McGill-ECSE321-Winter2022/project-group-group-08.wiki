@@ -9,11 +9,12 @@ If any issue arises, please contact **(873) 354-3761**
 * (If you have @capacitor installed) Replace the sdk directory path by modifying the line with `sdk.dir` in `GroceryStore-IonicFrontend > android > local properties` 
 5. run `npx cap run` (you may expect an error, but this initializes the process)
 6. select `android`
-7. run `npx cap open android`
+7. run `npx cap open`
+8. select `android`
 > (Refer to figure 1) if it does not run, check your Gradle JDK version in Android Studio. Ensure that it is version 11. Downgrade it by going to `File > Settings > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK`
 
 > Wait until Gradle finish compiling
-8. Run the app on the simulator by clicking "Start" (green triangle) 
+9.. Run the app on the simulator by clicking "Start" (green triangle) 
 
 Potential Problems
 * incompatible JDK version (Gradle JDK version 11 will for sure work)
@@ -29,10 +30,11 @@ Potential Problems
 * (If you have @capacitor installed) Replace the sdk directory path by modifying the line with `sdk.dir` in `GroceryStore-IonicFrontend > android > local properties`
 5. run `npx cap run` (you may expect an error, but this initializes the process)
 6. select `android`
-7. run `npx cap open android`
+7. run `npx cap open`
+8. select `android`
 > (Refer to figure 1) if it does not run, check your Gradle JDK version in Android Studio. Ensure that it is version 11. Downgrade it by going to `Android Studio > Preferences > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK`
 > Wait until Gradle finish compiling
-8. Run the app on the simulator by clicking "Start" (green triangle) 
+9. Run the app on the simulator by clicking "Start" (green triangle) 
 
 Potential Problems
 * incompatible JDK version (Gradle JDK version 11 will for sure work)
