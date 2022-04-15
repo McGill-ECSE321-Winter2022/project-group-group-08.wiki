@@ -14,6 +14,7 @@ If any issue arises, please contact **(873) 354-3761**
 > (Refer to figure 1) if it does not run, check your Gradle JDK version in Android Studio. Ensure that it is version 11. Downgrade it by going to `File > Settings > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK`
 
 > Wait until Gradle finish compiling
+
 9.. Run the app on the simulator by clicking "Start" (green triangle) 
 
 Potential Problems (go back to step 5 when fixed)
@@ -34,6 +35,7 @@ Potential Problems (go back to step 5 when fixed)
 8. select `android`
 > (Refer to figure 1) if it does not run, check your Gradle JDK version in Android Studio. Ensure that it is version 11. Downgrade it by going to `Android Studio > Preferences > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK`
 > Wait until Gradle finish compiling
+
 9. Run the app on the simulator by clicking "Start" (green triangle) 
 
 Potential Problems (go back to step 5 when fixed)
